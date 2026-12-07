@@ -1,0 +1,105 @@
+[
+  {
+    "category":"Java",
+    "question":"What is OOP?",
+    "answer":"Object Oriented Programming."
+  },
+  {
+    "category":"Java",
+    "question":"What is Inheritance?",
+    "answer":"Acquiring properties of parent class."
+  },
+  {
+    "category":"Java",
+    "question":"Difference between Array and ArrayList?",
+    "answer":"Array size fixed, ArrayList dynamic."
+  },
+  {
+    "category":"Java",
+    "question":"What is Polymorphism?",
+    "answer":"One interface multiple forms."
+  },
+  {
+    "category":"Java",
+    "question":"What is Encapsulation?",
+    "answer":"Wrapping data and methods together."
+  },
+
+  {
+    "category":"Android",
+    "question":"What is Activity?",
+    "answer":"Single screen in Android."
+  },
+  {
+    "category":"Android",
+    "question":"What is Intent?",
+    "answer":"Used to communicate between components."
+  },
+  {
+    "category":"Android",
+    "question":"What is RecyclerView?",
+    "answer":"Efficient list component."
+  },
+  {
+    "category":"Android",
+    "question":"What is Fragment?",
+    "answer":"Reusable UI component."
+  },
+  {
+    "category":"Android",
+    "question":"What is ViewModel?",
+    "answer":"Stores UI related data."
+  },
+
+  {
+    "category":"DBMS",
+    "question":"What is Primary Key?",
+    "answer":"Unique identifier for records."
+  },
+  {
+    "category":"DBMS",
+    "question":"What is Normalization?",
+    "answer":"Reducing redundancy."
+  },
+  {
+    "category":"DBMS",
+    "question":"Difference between DELETE and TRUNCATE?",
+    "answer":"DELETE removes rows, TRUNCATE removes all rows."
+  },
+  {
+    "category":"DBMS",
+    "question":"What is Foreign Key?",
+    "answer":"Creates relationship between tables."
+  },
+  {
+    "category":"DBMS",
+    "question":"What is SQL?",
+    "answer":"Structured Query Language."
+  },
+
+  {
+    "category":"HR",
+    "question":"Tell me about yourself.",
+    "answer":"Introduce education, skills and goals."
+  },
+  {
+    "category":"HR",
+    "question":"Why should we hire you?",
+    "answer":"Explain strengths and value."
+  },
+  {
+    "category":"HR",
+    "question":"What are your strengths?",
+    "answer":"Communication, teamwork, adaptability."
+  },
+  {
+    "category":"HR",
+    "question":"Where do you see yourself in 5 years?",
+    "answer":"Career growth and contribution."
+  },
+  {
+    "category":"HR",
+    "question":"Why do you want this job?",
+    "answer":"Match skills with role."
+  }
+]

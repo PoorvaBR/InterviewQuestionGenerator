@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">IQ app - Interview Questions</string>
+    <string name="subtitle">Learn. Practice. Succeed.</string>
+    <string name="show_answer">Show Answer</string>
+    <string name="next_question">Next Question</string>
+    <string name="category_java">☕ Java</string>
+    <string name="category_android">📱 Android</string>
+    <string name="category_dsa">🔢 DSA</string>
+    <string name="category_sql">🗄️ SQL</string>
+    <string name="category_system_design">🏗️ System Design</string>
+    <string name="category_hr">👔 HR</string>
+    <string name="pause">⏸ Pause</string>
+    <string name="resume">▶ Resume</string>
+    <string name="reset">⟲ Reset</string>
+    <string name="check_answer">Check Answer and Get Score</string>
+</resources>

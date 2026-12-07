@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AlgoViz Theme Colors - Night Mode -->
+    <color name="primary">#1E3A5F</color>
+    <color name="primary_dark">#0F1E35</color>
+    <color name="secondary">#FF9800</color>
+    <color name="accent_cyan">#00BCD4</color>
+    <color name="accent_green">#4CAF50</color>
+    <color name="accent_blue">#2196F3</color>
+    <color name="accent_purple">#9C27B0</color>
+
+    <color name="background">#0F1E35</color>
+    <color name="surface">#1A2F4B</color>
+    <color name="surface_light">#243447</color>
+
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0BEC5</color>
+
+    <!-- Category Colors -->
+    <color name="category_java">#FF6B6B</color>
+    <color name="category_android">#4ECDC4</color>
+    <color name="category_dsa">#45B7D1</color>
+    <color name="category_sql">#96CEB4</color>
+    <color name="category_system_design">#FFEAA7</color>
+    <color name="category_hr">#DDA15E</color>
+
+    <!-- Difficulty Colors -->
+    <color name="difficulty_easy">#4CAF50</color>
+    <color name="difficulty_medium">#FF9800</color>
+    <color name="difficulty_hard">#F44336</color>
+
+</resources>
+
